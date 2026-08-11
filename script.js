@@ -11,11 +11,6 @@ function validateForm() {
     let signature = document.getElementById("signature").value;
     let email = document.getElementById("email").value.trim();
 
-    if (fname === "") {
-        alert("Please enter your first name");
-        return false;
-    }
-
     if (lname === "") {
         alert("Please enter your last name");
         return false;
