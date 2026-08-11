@@ -1,7 +1,7 @@
 header 
 {
-    height: 80px;
-    border-radius: 7px;
+    height: 90px;
+    border-radius: 6px;
     background-color: skyblue;
     display: flex;
     justify-content: center;
@@ -10,7 +10,7 @@ header
 
 .body 
 {
-    height: 650px;
+    height: 660px;
     border-radius: 7px;
     background-color: beige;
     display: flex;
