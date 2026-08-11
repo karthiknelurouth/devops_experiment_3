@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Registration Page</h1>
+    </header>
+
+    <hr>
+
+    <div class="body">
+
+        <form method="get" onsubmit="return validateForm()">
+
+            <h2>Fill Form</h2>
+
+            First Name:
+            <input type="text" id="fname">
+            <br><br>
+
+            Last Name:
+            <input type="text" id="lname">
+            <br><br>
+
+            Father's Name:
+            <input type="text" id="father">
+            <br><br>
+
+            Mother's Name:
+            <input type="text" id="mother">
+            <br><br>
+
+            DOB:
+            <input type="date" id="dob">
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <br><br>
+
+            <table>
+                <tr>
+                    <th>Qualificatiooooon</th>
+                    <th>College</th>
+                </tr>
+
+                <tr>
+                    <td><input type="text" id="qualification"></td>
+                    <td><input type="text" id="college"></td>
+                </tr>
+            </table>
+
+            <br><br>
+
+            Upload Passport-size Photosss:
+            <input type="file" id="photo">
+            <br><br>
+
+            Upload Signature:
+            <input type="file" id="signature">
+            <br><br>
+
+            Email ID:
+            <input type="email" id="email">
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
+
+	<script src="script.js"></script>
+
+</body>
+
+</html>
